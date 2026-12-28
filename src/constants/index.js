@@ -7,16 +7,16 @@ export const HERO_CONTENT = `I am a passionate frontend developer with experienc
 export const EXPERIENCES = [
   {
     role: "Software Developer",
-    company: "SM Technology",
-    description: `Software development and web application development.`,
-    technologies: ["JavaScript", "React.js", "Node.js", "PHP", "MySQL"],
-  },
-  {
-    role: "Software Developer",
     company: "Teletalk Bangladesh Ltd.",
     status: "Currently working",
     description: `Working with PHP and MySQL-based applications, databases, and Linux server environments, including backend systems related to SMS and payment processing.`,
     technologies: ["PHP", "MySQL", "MariaDB", "Linux"],
+  },
+  {
+    role: "Software Developer",
+    company: "SM Technology",
+    description: `Software development and web application development.`,
+    technologies: ["JavaScript", "React.js", "Node.js", "PHP", "MySQL"],
   },
   {
     role: "Intern Developer",
