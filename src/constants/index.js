@@ -6,7 +6,19 @@ export const HERO_CONTENT = `I am a passionate frontend developer with experienc
 
 export const EXPERIENCES = [
   {
-    year: "1st February 2023 - 31st July 2024",
+    role: "Software Developer",
+    company: "SM Technology",
+    description: `Software development and web application development.`,
+    technologies: ["JavaScript", "React.js", "Node.js", "PHP", "MySQL"],
+  },
+  {
+    role: "Software Developer",
+    company: "Teletalk Bangladesh Ltd.",
+    status: "Currently working",
+    description: `Working with PHP and MySQL-based applications, databases, and Linux server environments, including backend systems related to SMS and payment processing.`,
+    technologies: ["PHP", "MySQL", "MariaDB", "Linux"],
+  },
+  {
     role: "Intern Developer",
     company: "Zed and Zed IT",
     description: `Developed a file management application for office use using React, Node.js, and Firebase. Collaborated effectively with other interns and successfully met project deadlines set by the assigned supervisor. Provided daily updates on project progress to ensure transparency and alignment with team goals.  `,
