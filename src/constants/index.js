@@ -64,7 +64,7 @@ export const PROJECTS = [
 ];
 
 export const CONTACT = {
-  address: "Ma Villa, Kuratoli, Vatara, Kuril, Dhaka ",
+  address: "Adarsha Nagar, Middle Badda, Dhaka",
   phoneNo: "+880 1680004310 ",
   email: "syedmisbah38@gmail.com",
 };
